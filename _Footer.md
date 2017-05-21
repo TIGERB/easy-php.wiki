@@ -1,1 +1,1 @@
-![A lightweight PHP framework for studying](https://segmentfault.com/img/bVNg9F?w=500&h=500)
+A lightweight PHP framework for studying
