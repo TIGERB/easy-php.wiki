@@ -1,1 +1,1 @@
-A lightweight PHP framework for studying Power by [TIGERB](https://github.com/TIGERB)
+A Faster Lightweight Full-Stack PHP Framework Power by [TIGERB](https://github.com/TIGERB)
